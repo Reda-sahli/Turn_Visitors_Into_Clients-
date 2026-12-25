@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/sahli-reda-logo.jpg">
+  <link rel="apple-touch-icon" href="assets/sahli-reda-logo.jpg">
+
+  <!-- Primary SEO Meta Tags (Google Search Console High-Intent Keywords: AR / FR / EN) -->
+  <title>Sahli Reda | تصميم مواقع ومتاجر إلكترونية — Création Site Web &amp; E-Commerce Maroc</title>
+  <meta name="description" content="Sahlireda مطور ويب في المغرب متخصص في إنشاء المتاجر الإلكترونية (مثل rikedam.store)، صفحات الهبوط (Landing Page)، أنظمة تسيير الشركات، وتصوير المنتجات للتسويق. Développeur web freelance Maroc: création site web, boutique en ligne, système de gestion sur mesure et shooting produit.">
+  <meta name="keywords" content="تصميم موقع إلكتروني المغرب, إنشاء متجر إلكتروني, موقع تعريفي, صفحة هبوط احترافية, برمجة مواقع وتطبيقات, نظام تسيير الشركات, تسيير المخزون, الفوترة, CRM, تصوير المنتجات, باكشوت, مكناس, مطور ويب المغرب, création site web Maroc, site vitrine Maroc, landing page Maroc, création boutique en ligne Maroc, développement sur mesure, système de gestion PME, gestion de stock, facturation, CRM Maroc, paiement à la livraison COD, photographie de produits, packshot produit, maintenance site web, SEO local Meknès, développeur web freelance Maroc, rikedam.store, Sahli Reda, coodenow">
+  <meta name="author" content="Sahlireda (Reda Sahli)">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#090D16">
+
+  <!-- Open Graph / Social Sharing (Instagram / WhatsApp / LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sahli Reda | Websites, E-Commerce Stores, Management Systems &amp; Brand Visuals">
+  <meta property="og:description" content="Turn Instagram visitors into paying clients. Custom code websites, fast landing pages, e-commerce stores (RIKEDAM), management systems &amp; product photography.">
+  <meta property="og:site_name" content="Sahlireda">
+  <meta property="og:locale" content="ar_MA">
+  <meta property="og:locale:alternate" content="fr_MA">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Structured Data (JSON-LD) for Google Rich Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Sahlireda",
+    "alternateName": "coodenow",
+    "description": "Custom web development, e-commerce stores, high-converting landing pages, business management systems, and product/brand photography in Morocco.",
+    "url": "https://reda-sahli.github.io/coodenow/",
+    "email": "coodenow@gmail.com",
+    "telephone": "+212631368295",
+    "areaServed": ["MA", "FR", "Worldwide"],
+    "sameAs": [
+      "https://www.instagram.com/sahli_reda_/",
+      "https://github.com/Reda-sahli",
+      "https://rikedam.store"
+    ],
+    "serviceType": [
+      "Création site web sur mesure",
+      "Création boutique en ligne E-Commerce",
+      "Landing Page haute conversion",
+      "Système de gestion pour entreprises",
+      "Photographie produit et branding marketing"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Cairo (AR) + Plus Jakarta Sans & Inter (FR/EN) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS (Dynamically swapped between RTL & LTR in js/main.js) -->
+  <link id="bootstrap-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       A. STICKY GLASSMORPHIC NAVBAR
+       ========================================================= -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand brand-logo d-flex align-items-center gap-2" href="#hero">
+        <img src="assets/sahli-reda-logo.jpg" alt="Sahli Reda Logo" class="brand-logo-img">
+        <span class="brand-name">Sahli Reda</span>
+      </a>
+
+      <!-- Mobile Controls (Language + Theme + Toggler) -->
+      <div class="d-flex align-items-center gap-2 d-lg-none">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Toggle theme" title="Theme">
+          <i class="bi bi-sun-fill"></i>
+        </button>
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-links-list">
+          <li class="nav-item"><a class="nav-link" href="#packages" data-i18n="nav.packages">العروض</a></li>
+          <li class="nav-item"><a class="nav-link" href="#marketing" data-i18n="nav.marketing">التصوير والتسويق</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio" data-i18n="nav.projects">المشاريع (24+)</a></li>
+          <li class="nav-item"><a class="nav-link" href="#comparison" data-i18n="nav.why">لماذا Custom؟</a></li>
+          <li class="nav-item"><a class="nav-link" href="#process" data-i18n="nav.process">كيف نعمل</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq" data-i18n="nav.faq">الأسئلة</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">تواصل معنا</a></li>
+        </ul>
+
+        <div class="d-flex flex-wrap align-items-center gap-2 nav-actions">
+          <!-- Language Pill Switcher -->
+          <div class="lang-switcher" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn" data-lang="ar">AR</button>
+            <button type="button" class="lang-btn" data-lang="fr">FR</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+
+          <!-- Desktop Theme Toggle -->
+          <button class="icon-btn theme-toggle d-none d-lg-inline-flex" type="button" aria-label="Toggle theme" title="Theme">
+            <i class="bi bi-sun-fill"></i>
+          </button>
+
+          <!-- WhatsApp Nav CTA -->
+          <a href="https://wa.me/212631368295" target="_blank" rel="noopener noreferrer" class="btn btn-nav-wa js-wa-general">
+            <i class="bi bi-whatsapp"></i>
+            <span data-i18n="nav.cta">ابدأ على واتساب</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       B. HERO SECTION (Built for Instagram Mobile Traffic)
+       ========================================================= -->
+  <header id="hero" class="hero-section">
+    <!-- Animated Background Layers -->
+    <div class="hero-bg-mesh" aria-hidden="true"></div>
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+    <div class="hero-moroccan-pattern" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7 text-center text-lg-start hero-copy-col">
+          <!-- Pulsing Urgency Badge -->
+          <div class="urgency-badge reveal">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero.urgency">متاح الآن • مكانان فقط متبقيان هذا الشهر للمشاريع المخصصة</span>
+          </div>
+
+          <!-- Headline -->
+          <h1 class="hero-title reveal reveal-delay-1" data-i18n-html="hero.title">
+            حوّل زوار إنستغرام إلى <span class="text-gradient">عملاء حقيقيين</span> بمواقع ومتاجر سريعة ومخصصة
+          </h1>
+
+          <!-- Dynamic Typing Subtitle -->
+          <div class="hero-typing-wrap reveal reveal-delay-2">
+            <span class="typing-prefix" data-i18n="hero.typingPrefix">متخصصون في:</span>
+            <span class="typing-text" id="typingText"></span><span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <!-- Trust Statement + RIKEDAM Credibility -->
+          <p class="hero-subtitle reveal reveal-delay-2" data-i18n-html="hero.subtitle">
+            مطوّر براند <a href="https://rikedam.store" target="_blank" rel="noopener noreferrer" class="gold-link">RIKEDAM (rikedam.store)</a>. نساعد أصحاب المتاجر، الشركات الناشئة وأصحاب المنتجات على إطلاق مواقع سريعة، أنظمة تسيير ذكية، وصور منتجات احترافية ترفع المبيعات.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="hero-ctas d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start reveal reveal-delay-3">
+            <a href="https://wa.me/212631368295" target="_blank" rel="noopener noreferrer" class="btn btn-primary-shimmer btn-lg js-wa-general">
+              <i class="bi bi-whatsapp"></i>
+              <span data-i18n="hero.ctaPrimary">احصل على عرض سعر مجاني عبر واتساب</span>
+            </a>
+            <a href="#portfolio" class="btn btn-glass btn-lg">
+              <i class="bi bi-grid-3x3-gap-fill"></i>
+              <span data-i18n="hero.ctaSecondary">استكشف +24 مشروعاً</span>
+            </a>
+          </div>
+
+          <!-- Service Quick Pills (Mirroring Brand Flyers) -->
+          <div class="hero-service-pills d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start mt-4 reveal reveal-delay-3">
+            <span class="mini-pill pill-cyan"><i class="bi bi-code-slash"></i> <span data-i18n="pills.custom">Custom Code</span></span>
+            <span class="mini-pill pill-emerald"><i class="bi bi-bullseye"></i> <span data-i18n="pills.landing">Landing Pages</span></span>
+            <span class="mini-pill pill-gold"><i class="bi bi-bag-check-fill"></i> <span data-i18n="pills.ecom">E-Commerce Store</span></span>
+            <span class="mini-pill pill-indigo"><i class="bi bi-kanban-fill"></i> <span data-i18n="pills.system">Système de Gestion</span></span>
+            <span class="mini-pill pill-pink"><i class="bi bi-camera-fill"></i> <span data-i18n="pills.photo">Product Photos</span></span>
+          </div>
+
+          <!-- Animated Trust Metrics Strip -->
+          <div class="trust-strip row g-3 mt-4 reveal reveal-delay-4">
+            <div class="col-4">
+              <div class="trust-metric">
+                <div class="metric-value"><span class="counter" data-target="24">0</span>+</div>
+                <div class="metric-label" data-i18n="hero.stat1">مشروع منجز</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="trust-metric">
+                <div class="metric-value"><span class="counter" data-target="99">0</span>/100</div>
+                <div class="metric-label" data-i18n="hero.stat2">تركيز السرعة</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="trust-metric">
+                <div class="metric-value"><span class="counter" data-target="100">0</span>%</div>
+                <div class="metric-label" data-i18n="hero.stat3">ملائم للهاتف</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase Mockup (Inspired by Uploaded Flyers) -->
+        <div class="col-lg-5 reveal reveal-delay-2">
+          <div class="hero-mockup-stage">
+            <div class="mockup-glow" aria-hidden="true"></div>
+
+            <!-- Main Laptop / Dashboard Frame -->
+            <div class="glass-device device-desktop">
+              <div class="device-bar">
+                <div class="dots"><span></span><span></span><span></span></div>
+                <div class="device-url">rikedam.store — Dashboard</div>
+                <i class="bi bi-shield-lock-fill text-success small"></i>
+              </div>
+              <div class="device-screen">
+                <div class="screen-header">
+                  <div>
+                    <small class="text-muted d-block" data-i18n="hero.mockLabel">أداء المتجر والنظام</small>
+                    <strong class="screen-title">RIKEDAM Brand Store</strong>
+                  </div>
+                  <span class="live-chip"><i class="bi bi-broadcast"></i> LIVE</span>
+                </div>
+                <div class="screen-stats">
+                  <div class="mini-stat-box">
+                    <span class="stat-num text-cyan">99/100</span>
+                    <span class="stat-lbl">Speed</span>
+                  </div>
+                  <div class="mini-stat-box">
+                    <span class="stat-num text-emerald">+3.2x</span>
+                    <span class="stat-lbl">Sales</span>
+                  </div>
+                  <div class="mini-stat-box">
+                    <span class="stat-num text-gold">0.6s</span>
+                    <span class="stat-lbl">Load</span>
+                  </div>
+                </div>
+                <div class="mini-chart" aria-hidden="true">
+                  <div class="bar" style="height:38%"></div>
+                  <div class="bar" style="height:52%"></div>
+                  <div class="bar" style="height:46%"></div>
+                  <div class="bar" style="height:68%"></div>
+                  <div class="bar" style="height:61%"></div>
+                  <div class="bar" style="height:82%"></div>
+                  <div class="bar active" style="height:96%"></div>
+                </div>
+                <div class="screen-footer-tags">
+                  <span><i class="bi bi-check-circle-fill text-emerald"></i> Custom Checkout</span>
+                  <span><i class="bi bi-check-circle-fill text-cyan"></i> WhatsApp Orders</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Badge: Moroccan Quality -->
+            <div class="floating-badge badge-morocco">
+              <i class="bi bi-patch-check-fill text-gold"></i>
+              <div>
+                <strong data-i18n="hero.badgeMaTitle">100% مغربي</strong>
+                <small data-i18n="hero.badgeMaSub">جودة مضمونة</small>
+              </div>
+            </div>
+
+            <!-- Floating Badge: RIKEDAM Store -->
+            <a href="https://rikedam.store" target="_blank" rel="noopener noreferrer" class="floating-badge badge-rikedam">
+              <i class="bi bi-bag-heart-fill text-cyan"></i>
+              <div>
+                <strong>RIKEDAM</strong>
+                <small>rikedam.store</small>
+              </div>
+              <i class="bi bi-box-arrow-up-right small ms-1 opacity-75"></i>
+            </a>
+
+            <!-- Floating Badge: Product Photo Studio -->
+            <div class="floating-badge badge-photo">
+              <i class="bi bi-camera2 text-pink"></i>
+              <div>
+                <strong data-i18n="hero.badgePhotoTitle">تصوير احترافي</strong>
+                <small data-i18n="hero.badgePhotoSub">للمنتجات والبراند</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       C. THE 3 PACKAGES SECTION (WITH CONVERSION PSYCHOLOGY)
+       ========================================================= -->
+  <section id="packages" class="section-pad">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-eyebrow" data-i18n="packages.eyebrow">باقات مصممة لزيادة مبيعاتك</span>
+        <h2 class="section-title" data-i18n-html="packages.title">اختر الحل الأنسب <span class="text-gradient">لمشروعك</span></h2>
+        <p class="section-subtitle" data-i18n="packages.subtitle">سواء كنت تطلق منتجاً واحداً عبر الإعلانات أو تبني متجراً إلكترونياً ونظام تسيير متكامل لشركتك.</p>
+      </div>
+
+      <div class="row g-4 align-items-stretch pricing-grid">
+        <!-- Card 1: Landing Page (Fast Launch) -->
+        <div class="col-lg-4 reveal">
+          <article class="package-card package-landing h-100">
+            <div class="package-badge badge-fast">
+              <span data-i18n="packages.landing.badge">⚡ إطلاق سريع • الأفضل لإنستغرام والإعلانات</span>
+            </div>
+            <div class="package-icon icon-cyan">
+              <i class="bi bi-bullseye"></i>
+            </div>
+            <h3 class="package-name" data-i18n="packages.landing.name">صفحة هبوط (Landing Page)</h3>
+            <p class="package-desc" data-i18n="packages.landing.desc">مثالية لعرض علامتك التجارية أو خدمتك أو منتج واحد وتحويل نقرات إنستغرام مباشرة إلى طلبات عبر واتساب.</p>
+
+            <div class="package-price">
+              <span class="price-prefix" data-i18n="packages.startingFrom">ابتداءً من</span>
+              <span class="price-value" id="price-landing">600 DH</span>
+            </div>
+
+            <ul class="package-features">
+              <li><i class="bi bi-check-circle-fill text-cyan"></i> <span data-i18n="packages.landing.f1">تصميم صفحة واحدة احترافية عالية التحويل</span></li>
+              <li><i class="bi bi-check-circle-fill text-cyan"></i> <span data-i18n="packages.landing.f2">سرعة تحميل فائقة (كود نقي بدون ثقل)</span></li>
+              <li><i class="bi bi-check-circle-fill text-cyan"></i> <span data-i18n="packages.landing.f3">متوافقة 100% مع الهواتف وزوار إنستغرام</span></li>
+              <li><i class="bi bi-check-circle-fill text-cyan"></i> <span data-i18n="packages.landing.f4">أزرار تواصل مباشرة (واتساب، إنستغرام، إيميل)</span></li>
+              <li><i class="bi bi-check-circle-fill text-cyan"></i> <span data-i18n="packages.landing.f5">أنيميشن ناعمة + خيار الوضع الليلي/النهاري</span></li>
+            </ul>
+
+            <div class="package-bonus bonus-cyan">
+              <i class="bi bi-gift-fill"></i>
+              <span data-i18n="packages.landing.bonus">هدية مجانية: SEO أساسي + إعداد الإطلاق المجاني</span>
+            </div>
+
+            <button type="button" class="btn btn-outline-cyan w-100 mt-auto js-wa-package" data-package="landing">
+              <i class="bi bi-whatsapp"></i>
+              <span data-i18n="packages.landing.cta">أطلق صفحة الهبوط الآن</span>
+            </button>
+          </article>
+        </div>
+
+        <!-- Card 2: WordPress (Standard CMS - Decoy Anchor) -->
+        <div class="col-lg-4 reveal reveal-delay-1">
+          <article class="package-card package-wp h-100">
+            <div class="package-badge badge-neutral">
+              <span data-i18n="packages.wp.badge">خيار قياسي</span>
+            </div>
+            <div class="package-icon icon-muted">
+              <i class="bi bi-wordpress"></i>
+            </div>
+            <h3 class="package-name" data-i18n="packages.wp.name">موقع / متجر WordPress</h3>
+            <p class="package-desc" data-i18n="packages.wp.desc">موقع تقليدي بنظام إدارة محتوى (CMS) أو متجر WooCommerce قياسي لإدارة الصفحات الأساسية.</p>
+
+            <div class="package-price">
+              <span class="price-prefix" data-i18n="packages.startingFrom">ابتداءً من</span>
+              <span class="price-value" id="price-wordpress">1,500 DH</span>
+            </div>
+
+            <ul class="package-features">
+              <li><i class="bi bi-check2 text-muted"></i> <span data-i18n="packages.wp.f1">إعداد WordPress و WooCommerce</span></li>
+              <li><i class="bi bi-check2 text-muted"></i> <span data-i18n="packages.wp.f2">تخصيص قالب جاهز</span></li>
+              <li><i class="bi bi-check2 text-muted"></i> <span data-i18n="packages.wp.f3">لوحة تحكم قياسية للمحتوى</span></li>
+              <li><i class="bi bi-check2 text-muted"></i> <span data-i18n="packages.wp.f4">صفحات ونماذج اتصال أساسية</span></li>
+              <li class="feature-limit"><i class="bi bi-exclamation-triangle-fill"></i> <span data-i18n="packages.wp.l1">يعتمد على إضافات خارجية (Plugins)</span></li>
+              <li class="feature-limit"><i class="bi bi-info-circle-fill"></i> <span data-i18n="packages.wp.l2">يتطلب تحديثات مستمرة للإضافات</span></li>
+              <li class="feature-limit"><i class="bi bi-info-circle-fill"></i> <span data-i18n="packages.wp.l3">محدود في المنطق والأنظمة المخصصة</span></li>
+            </ul>
+
+            <button type="button" class="btn btn-outline-secondary-glass w-100 mt-auto js-wa-package" data-package="wordpress">
+              <i class="bi bi-whatsapp"></i>
+              <span data-i18n="packages.wp.cta">استفسر عن WordPress</span>
+            </button>
+          </article>
+        </div>
+
+        <!-- Card 3: Custom Code App / Store / Management System (HERO OFFER) -->
+        <div class="col-lg-4 reveal reveal-delay-2">
+          <article class="package-card package-custom hero-offer h-100">
+            <div class="hero-offer-border" aria-hidden="true"></div>
+            <div class="package-badge badge-popular">
+              <span data-i18n="packages.custom.badge">👑 الأكثر طلباً • أقصى سرعة وقوة</span>
+            </div>
+            <div class="package-icon icon-gradient">
+              <i class="bi bi-code-slash"></i>
+            </div>
+            <h3 class="package-name" data-i18n="packages.custom.name">موقع / متجر / نظام تسيير مخصص</h3>
+            <p class="package-desc" data-i18n="packages.custom.desc">مبني 100% من الصفر للبراندات الطموحة، المتاجر الإلكترونية (مثل RIKEDAM)، والشركات التي تحتاج نظام تسيير احترافي.</p>
+
+            <div class="package-price">
+              <span class="price-prefix" data-i18n="packages.startingFrom">ابتداءً من</span>
+              <span class="price-value text-gradient" id="price-custom">5,500 DH</span>
+            </div>
+
+            <ul class="package-features">
+              <li><i class="bi bi-check-circle-fill text-emerald"></i> <span data-i18n="packages.custom.f1">كود مخصص 100% — بدون قوالب ثقيلة أو إضافات</span></li>
+              <li><i class="bi bi-check-circle-fill text-emerald"></i> <span data-i18n="packages.custom.f2">سرعة 99/100 على جوجل وحماية متقدمة</span></li>
+              <li><i class="bi bi-check-circle-fill text-emerald"></i> <span data-i18n="packages.custom.f3">تصميم UI/UX فريد يعكس هوية البراند</span></li>
+              <li><i class="bi bi-check-circle-fill text-emerald"></i> <span data-i18n="packages.custom.f4">متجر مخصص، لوحة تحكم، API، أو نظام تسيير (Stock/Factures)</span></li>
+              <li><i class="bi bi-check-circle-fill text-emerald"></i> <span data-i18n="packages.custom.f5">متعدد اللغات ويدعم RTL + ملكية كاملة للكود المصدري</span></li>
+            </ul>
+
+            <div class="package-bonus bonus-vip">
+              <i class="bi bi-stars"></i>
+              <span data-i18n="packages.custom.bonus">مزايا VIP مجانية: تسريع الأداء + ربط المبيعات بواتساب + دعم أولوية لمدة 30 يوماً</span>
+            </div>
+
+            <button type="button" class="btn btn-primary-shimmer w-100 mt-auto js-wa-package" data-package="custom">
+              <i class="bi bi-rocket-takeoff-fill"></i>
+              <span data-i18n="packages.custom.cta">ابنِ مشروعي المخصص الآن</span>
+            </button>
+          </article>
+        </div>
+      </div>
+
+      <!-- Marketing Conversion Boosters: Comparison Table -->
+      <div id="comparison" class="comparison-card glass-card mt-5 reveal">
+        <div class="text-center mb-4">
+          <h3 class="h4 fw-bold mb-2" data-i18n="comparison.title">لماذا تختار البراندات الذكية الكود المخصص وصفحات الهبوط النقية؟</h3>
+          <p class="text-muted small mb-0" data-i18n="comparison.subtitle">مقارنة سريعة توضح الفرق الحقيقي في الأداء والنتائج</p>
+        </div>
+        <div class="table-responsive">
+          <table class="table comparison-table align-middle mb-0">
+            <thead>
+              <tr>
+                <th data-i18n="comparison.feature">الميزة</th>
+                <th class="text-center text-cyan" data-i18n="comparison.landing">Landing Page</th>
+                <th class="text-center text-muted" data-i18n="comparison.wp">WordPress</th>
+                <th class="text-center col-highlight" data-i18n="comparison.custom">Custom Code 👑</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="comparison.r1">سرعة التحميل</td>
+                <td class="text-center"><span class="comp-yes"><i class="bi bi-lightning-charge-fill"></i> <span data-i18n="comparison.fast">فائقة</span></span></td>
+                <td class="text-center"><span class="comp-mid" data-i18n="comparison.medium">متوسطة</span></td>
+                <td class="text-center col-highlight"><span class="comp-best"><i class="bi bi-check-circle-fill"></i> 99/100</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="comparison.r2">تصميم فريد للبراند</td>
+                <td class="text-center"><i class="bi bi-check-circle-fill text-cyan"></i></td>
+                <td class="text-center"><span class="comp-mid" data-i18n="comparison.limited">محدود بقالب</span></td>
+                <td class="text-center col-highlight"><i class="bi bi-check-circle-fill text-emerald"></i></td>
+              </tr>
+              <tr>
+                <td data-i18n="comparison.r3">الحماية والأمان</td>
+                <td class="text-center"><i class="bi bi-check-circle-fill text-cyan"></i></td>
+                <td class="text-center"><span class="comp-mid" data-i18n="comparison.needsUpdates">يتطلب تحديثات</span></td>
+                <td class="text-center col-highlight"><i class="bi bi-shield-fill-check text-emerald"></i></td>
+              </tr>
+              <tr>
+                <td data-i18n="comparison.r4">بدون ثقل الإضافات (Zero Bloat)</td>
+                <td class="text-center"><i class="bi bi-check-circle-fill text-cyan"></i></td>
+                <td class="text-center"><i class="bi bi-x-circle-fill text-danger opacity-75"></i></td>
+                <td class="text-center col-highlight"><i class="bi bi-check-circle-fill text-emerald"></i></td>
+              </tr>
+              <tr>
+                <td data-i18n="comparison.r5">قابلية التوسع ونظام تسيير</td>
+                <td class="text-center"><span class="comp-mid" data-i18n="comparison.singlePage">صفحة واحدة</span></td>
+                <td class="text-center"><span class="comp-mid" data-i18n="comparison.medium">متوسطة</span></td>
+                <td class="text-center col-highlight"><i class="bi bi-check-circle-fill text-emerald"></i> <span class="small fw-semibold" data-i18n="comparison.unlimited">غير محدودة</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="comparison.r6">ملكية كاملة للكود</td>
+                <td class="text-center"><i class="bi bi-check-circle-fill text-cyan"></i></td>
+                <td class="text-center"><span class="comp-mid" data-i18n="comparison.partial">جزئية</span></td>
+                <td class="text-center col-highlight"><i class="bi bi-check-circle-fill text-emerald"></i> 100%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Risk-Reversal Guarantee Strip -->
+      <div class="guarantee-strip glass-card mt-4 reveal">
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 text-center text-md-start">
+          <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+            <div class="guarantee-icon">
+              <i class="bi bi-shield-check"></i>
+            </div>
+            <div>
+              <strong class="d-block fs-6" data-i18n="guarantee.title">عملية بدون مخاطرة: عاين ووافق على التصميم قبل الإطلاق النهائي</strong>
+              <span class="text-muted small" data-i18n="guarantee.subtitle">+ استشارة مجانية لمدة 15 دقيقة عبر واتساب لاختيار الحل الأنسب لميزانيتك وأهدافك.</span>
+            </div>
+          </div>
+          <a href="https://wa.me/212631368295" target="_blank" rel="noopener noreferrer" class="btn btn-outline-emerald flex-shrink-0 js-wa-general">
+            <i class="bi bi-whatsapp"></i>
+            <span data-i18n="guarantee.cta">احجز استشارتك المجانية</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       NEW: MARKETING, BRAND VISUALS & PRODUCT PHOTOGRAPHY
+       ========================================================= -->
+  <section id="marketing" class="section-pad section-alt">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6 reveal">
+          <span class="section-eyebrow eyebrow-gold" data-i18n="marketing.eyebrow">خدمة مكملة لرفع المبيعات</span>
+          <h2 class="section-title mb-3" data-i18n-html="marketing.title">عندك منتج وتحتاج <span class="text-gold">صور احترافية وتسويق</span> يبيع؟</h2>
+          <p class="section-subtitle mx-0 mb-4" data-i18n="marketing.subtitle">الصورة الاحترافية هي أول ما يوقف العميل في إنستغرام والإعلانات. نقدم لك خدمة متكاملة: تصوير وإخراج بصري لمنتجاتك، تصاميم إعلانية جاهزة للحملات، ومحتوى يعزز ثقة البراند ديالك.</p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-sm-6">
+              <div class="feature-mini-card">
+                <i class="bi bi-camera-fill text-gold"></i>
+                <h4 class="h6 fw-bold mb-1" data-i18n="marketing.c1Title">تصوير منتجات البراند</h4>
+                <p class="small text-muted mb-0" data-i18n="marketing.c1Desc">صور ستوديو عالية الجودة جاهزة للمتجر الإلكتروني وكتالوج واتساب.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="feature-mini-card">
+                <i class="bi bi-megaphone-fill text-cyan"></i>
+                <h4 class="h6 fw-bold mb-1" data-i18n="marketing.c2Title">تصاميم إعلانات Ads</h4>
+                <p class="small text-muted mb-0" data-i18n="marketing.c2Desc">بوسترات وكرياتيف إعلاني لإنستغرام وفيسبوك وتيك توك لزيادة نسبة النقر.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="feature-mini-card">
+                <i class="bi bi-palette2 text-emerald"></i>
+                <h4 class="h6 fw-bold mb-1" data-i18n="marketing.c3Title">هوية بصرية متناسقة</h4>
+                <p class="small text-muted mb-0" data-i18n="marketing.c3Desc">ألوان، خطوط وأسلوب موحد بين متجرك الإلكتروني وحسابات التواصل.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="feature-mini-card">
+                <i class="bi bi-graph-up-arrow text-indigo"></i>
+                <h4 class="h6 fw-bold mb-1" data-i18n="marketing.c4Title">SEO وجاهزية جوجل</h4>
+                <p class="small text-muted mb-0" data-i18n="marketing.c4Desc">كلمات مفتاحية مدروسة من Google Search Console لجلب عملاء مجانيين.</p>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-gold-glow js-wa-package" data-package="marketing">
+            <i class="bi bi-whatsapp"></i>
+            <span data-i18n="marketing.cta">اطلب باقة الصور والتسويق لمنتجك</span>
+          </button>
+        </div>
+
+        <div class="col-lg-6 reveal reveal-delay-1">
+          <div class="marketing-visual-grid">
+            <div class="visual-tile tile-tall tile-studio">
+              <div class="tile-overlay">
+                <span class="tile-tag"><i class="bi bi-camera"></i> Studio Shot</span>
+                <h5 class="mb-1" data-i18n="marketing.v1Title">إخراج بصري فاخر للمنتجات</h5>
+                <small data-i18n="marketing.v1Sub">عطور • ملابس • إكسسوارات • تجميل</small>
+              </div>
+            </div>
+            <div class="visual-tile tile-ads">
+              <div class="tile-overlay">
+                <span class="tile-tag tag-cyan"><i class="bi bi-badge-ad"></i> Social Ads</span>
+                <h5 class="mb-0" data-i18n="marketing.v2Title">كرياتيف إعلاني يوقف التمرير</h5>
+              </div>
+            </div>
+            <div class="visual-tile tile-brand">
+              <div class="tile-overlay">
+                <span class="tile-tag tag-emerald"><i class="bi bi-bag-check"></i> RIKEDAM Case</span>
+                <h5 class="mb-0" data-i18n="marketing.v3Title">متجر + هوية + تسويق متكامل</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       E. PORTFOLIO SHOWCASE — 24+ PROJECTS
+       ========================================================= -->
+  <section id="portfolio" class="section-pad">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-eyebrow" data-i18n="portfolio.eyebrow">24+ مشروع منجز</span>
+        <h2 class="section-title" data-i18n-html="portfolio.title">نماذج من <span class="text-gradient">أعمالنا</span></h2>
+        <p class="section-subtitle" data-i18n="portfolio.subtitle">تصفّح مشاريع متنوعة في المتاجر الإلكترونية، أنظمة التسيير، صفحات الهبوط وWordPress — بما في ذلك علامة rikedam.store.</p>
+      </div>
+
+      <!-- Category Filter Pills with Live Counts -->
+      <div id="portfolioFilters" class="filter-pills d-flex flex-wrap justify-content-center gap-2 mb-5 reveal">
+        <!-- Populated dynamically by js/main.js -->
+      </div>
+
+      <!-- Dynamic 24-Project Grid -->
+      <div id="portfolioGrid" class="row g-4">
+        <!-- Populated dynamically by js/main.js from js/projects.js -->
+      </div>
+
+      <!-- Pagination / Load More Controls -->
+      <div class="text-center mt-5 reveal">
+        <p id="portfolioCountStatus" class="text-muted small mb-3"></p>
+        <div class="d-flex flex-wrap gap-3 justify-content-center">
+          <button id="loadMoreBtn" type="button" class="btn btn-primary-shimmer">
+            <i class="bi bi-plus-circle"></i>
+            <span data-i18n="portfolio.loadMore">عرض المزيد من المشاريع</span>
+          </button>
+          <button id="showAllBtn" type="button" class="btn btn-glass">
+            <i class="bi bi-grid-fill"></i>
+            <span data-i18n="portfolio.showAll">عرض الكل (23)</span>
+          </button>
+          <a href="https://wa.me/212631368295" target="_blank" rel="noopener noreferrer" class="btn btn-outline-emerald js-wa-general">
+            <i class="bi bi-whatsapp"></i>
+            <span data-i18n="portfolio.waCta">اطلب مشروعك على واتساب</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       F. SIMPLE 4-STEP PROCESS SECTION
+       ========================================================= -->
+  <section id="process" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-eyebrow" data-i18n="process.eyebrow">خطوات بسيطة وواضحة</span>
+        <h2 class="section-title" data-i18n-html="process.title">كيف نحول فكرتك إلى <span class="text-gradient">مشروع ناجح</span></h2>
+        <p class="section-subtitle" data-i18n="process.subtitle">من أول رسالة على واتساب إلى إطلاق الموقع واستقبال العملاء.</p>
+      </div>
+
+      <div class="row g-4 process-timeline">
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="process-card h-100">
+            <div class="step-number">01</div>
+            <div class="process-icon"><i class="bi bi-chat-dots-fill"></i></div>
+            <h3 class="h5 fw-bold mb-2" data-i18n="process.s1Title">محادثة واتساب مجانية</h3>
+            <p class="small text-muted mb-0" data-i18n="process.s1Desc">شاركنا فكرتك أو رابط صفحتك على إنستغرام في دقيقتين فقط.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
+          <div class="process-card h-100">
+            <div class="step-number">02</div>
+            <div class="process-icon"><i class="bi bi-diagram-3-fill"></i></div>
+            <h3 class="h5 fw-bold mb-2" data-i18n="process.s2Title">الخطة والمعاينة</h3>
+            <p class="small text-muted mb-0" data-i18n="process.s2Desc">نختار معك أنسب خيار (Landing Page، Custom Code أو WordPress) ونرسم هيكلة المشروع.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
+          <div class="process-card h-100">
+            <div class="step-number">03</div>
+            <div class="process-icon"><i class="bi bi-code-square"></i></div>
+            <h3 class="h5 fw-bold mb-2" data-i18n="process.s3Title">برمجة سريعة ونظيفة</h3>
+            <p class="small text-muted mb-0" data-i18n="process.s3Desc">تطوير موجه للهاتف والسرعة مع إرسال معاينات دورية لتتأكد من كل تفصيل.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-3">
+          <div class="process-card h-100">
+            <div class="step-number">04</div>
+            <div class="process-icon"><i class="bi bi-rocket-takeoff-fill"></i></div>
+            <h3 class="h5 fw-bold mb-2" data-i18n="process.s4Title">الإطلاق والدعم</h3>
+            <p class="small text-muted mb-0" data-i18n="process.s4Desc">رفع الموقع على الدومين والاستضافة مع شرح كامل للاستخدام ودعم ما بعد الإطلاق.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5 reveal">
+        <a href="https://wa.me/212631368295" target="_blank" rel="noopener noreferrer" class="btn btn-primary-shimmer btn-lg js-wa-general">
+          <i class="bi bi-whatsapp"></i>
+          <span data-i18n="process.waCta">ابدأ الخطوة 01 الآن عبر واتساب</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       G. INTERACTIVE "NOT SURE WHICH ONE?" QUICK PROJECT BUILDER
+       ========================================================= -->
+  <section id="contact" class="section-pad">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-eyebrow" data-i18n="builder.eyebrow">غير متأكد أي باقة تناسبك؟</span>
+        <h2 class="section-title" data-i18n-html="builder.title">كوّن طلبك في <span class="text-gradient">10 ثوانٍ</span></h2>
+        <p class="section-subtitle" data-i18n="builder.subtitle">اختر ما تحتاجه وسنجهز لك رسالة مرتبة لإرسالها مباشرة إلى Sahlireda على واتساب.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-9 reveal">
+          <div class="builder-card glass-card">
+            <div class="mb-4">
+              <label class="builder-label" data-i18n="builder.q1">1. ماذا تحتاج؟</label>
+              <div class="builder-options" id="builderServiceOptions">
+                <button type="button" class="builder-pill active" data-value="landing" data-i18n="builder.sLanding">صفحة هبوط (Landing Page)</button>
+                <button type="button" class="builder-pill" data-value="custom" data-i18n="builder.sCustom">تطبيق / نظام تسيير مخصص</button>
+                <button type="button" class="builder-pill" data-value="store" data-i18n="builder.sStore">متجر إلكتروني (E-Commerce)</button>
+                <button type="button" class="builder-pill" data-value="wordpress" data-i18n="builder.sWp">موقع WordPress</button>
+                <button type="button" class="builder-pill" data-value="marketing" data-i18n="builder.sPhoto">تصوير منتجات وتسويق</button>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label class="builder-label" data-i18n="builder.q2">2. ما هو هدفك الأساسي؟</label>
+              <div class="builder-options" id="builderGoalOptions">
+                <button type="button" class="builder-pill active" data-value="sales" data-i18n="builder.gSales">زيادة مبيعات إنستغرام</button>
+                <button type="button" class="builder-pill" data-value="brand" data-i18n="builder.gBrand">صورة احترافية للبراند</button>
+                <button type="button" class="builder-pill" data-value="system" data-i18n="builder.gSystem">نظام تسيير ومميزات مخصصة</button>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label for="builderNote" class="builder-label" data-i18n="builder.q3">3. اسم مشروعك أو حساب إنستغرام (اختياري)</label>
+              <input type="text" id="builderNote" class="form-control builder-input" placeholder="@my_brand / اسم المشروع">
+            </div>
+
+            <div class="builder-preview mb-4">
+              <small class="text-muted d-block mb-1"><i class="bi bi-eye"></i> <span data-i18n="builder.previewLabel">معاينة الرسالة التي ستُرسل:</span></small>
+              <p id="builderPreviewText" class="mb-0 small"></p>
+            </div>
+
+            <button type="button" id="sendBuilderBtn" class="btn btn-primary-shimmer btn-lg w-100">
+              <i class="bi bi-whatsapp"></i>
+              <span data-i18n="builder.sendBtn">أرسل التفاصيل إلى Sahlireda على واتساب</span>
+            </button>
+          </div>
+
+          <!-- Social Direct Action Cards -->
+          <div class="row g-3 mt-4">
+            <div class="col-md-4">
+              <a href="https://wa.me/212631368295" target="_blank" rel="noopener noreferrer" class="social-card js-wa-general" style="border-color: rgba(16, 185, 129, 0.4);">
+                <div class="social-icon" style="background: rgba(16, 185, 129, 0.16); color: #10B981;"><i class="bi bi-whatsapp"></i></div>
+                <div>
+                  <strong class="d-block">WhatsApp Direct</strong>
+                  <span class="text-muted small" data-i18n="builder.waDirectSub">رد سريع • استشارة مجانية</span>
+                </div>
+                <i class="bi bi-arrow-up-left ms-auto mirror-rtl"></i>
+              </a>
+            </div>
+            <div class="col-md-4">
+              <a href="https://www.instagram.com/sahli_reda_/" target="_blank" rel="noopener noreferrer" class="social-card social-ig">
+                <div class="social-icon"><i class="bi bi-instagram"></i></div>
+                <div>
+                  <strong class="d-block">Instagram DM</strong>
+                  <span class="text-muted small">@sahli_reda_</span>
+                </div>
+                <i class="bi bi-arrow-up-left ms-auto mirror-rtl"></i>
+              </a>
+            </div>
+            <div class="col-md-4">
+              <a href="mailto:coodenow@gmail.com" class="social-card social-mail">
+                <div class="social-icon"><i class="bi bi-envelope-fill"></i></div>
+                <div>
+                  <strong class="d-block">Email</strong>
+                  <span class="text-muted small">coodenow@gmail.com</span>
+                </div>
+                <i class="bi bi-arrow-up-left ms-auto mirror-rtl"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       H. OBJECTION-BUSTING FAQ (Bootstrap Accordion)
+       ========================================================= -->
+  <section id="faq" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-eyebrow" data-i18n="faq.eyebrow">الأسئلة الشائعة</span>
+        <h2 class="section-title" data-i18n-html="faq.title">إجابات واضحة <span class="text-gradient">قبل البدء</span></h2>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <div class="accordion custom-accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" data-i18n="faq.q1">
+                  الكود المخصص أم WordPress — أيهما أفضل لمشروعي؟
+                </button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" data-i18n="faq.a1">
+                  الكود المخصص يتفوق دائماً في السرعة، الأمان، والتصميم الفريد بدون ثقل الإضافات (Plugins)، وهو الأفضل للبراندات الجادة وأنظمة التسيير. أما إذا كنت تطلق منتجاً أو خدمة بسرعة بأقل تكلفة، فصفحة الهبوط (Landing Page) هي أذكى بداية.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" data-i18n="faq.q2">
+                  كم يستغرق تصميم صفحة هبوط أو متجر إلكتروني؟
+                </button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" data-i18n="faq.a2">
+                  صفحة الهبوط الاحترافية تكون جاهزة عادة خلال 2 إلى 4 أيام عمل. أما المتاجر الإلكترونية ومواقع الشركات فتستغرق بين 7 إلى 14 يوماً، وأنظمة التسيير المخصصة حسب حجم الميزات المطلوبة مع جدول زمني واضح قبل البدء.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" data-i18n="faq.q3">
+                  هل سيعمل الموقع بسلاسة لزوار إنستغرام عبر الهاتف؟
+                </button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" data-i18n="faq.a3">
+                  نعم 100%! كل مشاريعنا تُبنى بمنهجية Mobile-First خصيصاً لزوار إنستغرام وفيسبوك وتيك توك، مع أوقات تحميل سريعة وأزرار طلب واضحة تحوّل الزائر إلى عميل في ثوانٍ.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" data-i18n="faq.q4">
+                  هل يمكنكم ربط الطلب عبر واتساب أو الدفع الإلكتروني أو تصوير المنتجات؟
+                </button>
+              </h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" data-i18n="faq.a4">
+                  بالتأكيد. ندمج الطلب المباشر عبر واتساب، الدفع عند الاستلام (COD)، بوابات الدفع الإلكتروني، لوحات تتبع الطلبات والمخزون، وكذلك باقة تصوير المنتجات والتصاميم الإعلانية لمن يحتاج هوية بصرية احترافية.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" data-i18n="faq.q5">
+                  كيف نبدأ العمل معاً؟
+                </button>
+              </h3>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" data-i18n="faq.a5">
+                  اضغط على زر واتساب وأخبرنا باختصار عن مشروعك أو منتجك. سنرد عليك باستشارة مجانية وعرض واضح، وبعد الاتفاق نبدأ التصميم مع معاينة مستمرة حتى ترضى 100% قبل الإطلاق.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-4 reveal">
+            <a href="https://wa.me/212631368295" target="_blank" rel="noopener noreferrer" class="btn btn-outline-emerald btn-lg js-wa-general">
+              <i class="bi bi-whatsapp"></i>
+              <span data-i18n="faq.waCta">لديك سؤال آخر؟ اسألني مباشرة على واتساب</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       I. CLEAN FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-lg-5 text-center text-lg-start">
+          <a class="brand-logo d-inline-flex align-items-center gap-2 mb-2 text-decoration-none" href="#hero">
+            <img src="assets/sahli-reda-logo.jpg" alt="Sahli Reda Logo" class="brand-logo-img brand-logo-img-sm">
+            <span class="brand-name">Sahli Reda</span>
+          </a>
+          <p class="text-muted small mb-0" data-i18n="footer.bio">
+            مطور ويب متخصص في إنشاء المواقع، المتاجر الإلكترونية، أنظمة تسيير الشركات وتصوير المنتجات للتسويق. مطوّر براند rikedam.store.
+          </p>
+        </div>
+
+        <div class="col-lg-4 text-center">
+          <div class="footer-links d-flex flex-wrap justify-content-center gap-3">
+            <a href="#packages" data-i18n="nav.packages">العروض</a>
+            <a href="#marketing" data-i18n="nav.marketing">التسويق والصور</a>
+            <a href="#portfolio" data-i18n="nav.projects">المشاريع</a>
+            <a href="#faq" data-i18n="nav.faq">الأسئلة</a>
+            <a href="https://rikedam.store" target="_blank" rel="noopener noreferrer">rikedam.store</a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 text-center text-lg-end">
+          <div class="footer-socials d-inline-flex gap-2">
+            <a href="https://wa.me/212631368295" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="footer-social-btn js-wa-general"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://www.instagram.com/sahli_reda_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="mailto:coodenow@gmail.com" aria-label="Email" class="footer-social-btn"><i class="bi bi-envelope-fill"></i></a>
+            <a href="https://github.com/Reda-sahli" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="footer-social-btn"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider my-4">
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-muted">
+        <span data-i18n="footer.copy">© 2026 Sahli Reda. جميع الحقوق محفوظة.</span>
+        <span>+212 631-368295 • coodenow@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP BUTTON (Auto-adjusts for RTL/LTR)
+       ========================================================= -->
+  <a href="https://wa.me/212631368295" target="_blank" rel="noopener noreferrer" class="floating-wa js-wa-general" aria-label="Chat with Sahlireda on WhatsApp">
+    <span class="wa-pulse-ring" aria-hidden="true"></span>
+    <span class="wa-tooltip" data-i18n="floatingWa">تواصل مع Sahlireda</span>
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- =========================================================
+       PROJECT DETAIL MODAL (Bootstrap 5)
+       ========================================================= -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content glass-modal">
+        <div class="modal-header border-0 pb-0">
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <span id="modalCategoryBadge" class="badge rounded-pill"></span>
+            <span id="modalResultBadge" class="badge rounded-pill bg-success-subtle text-success"></span>
+          </div>
+          <button type="button" class="btn-close custom-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-3">
+          <div id="modalVisual" class="modal-project-visual mb-4"></div>
+          <h3 id="projectModalLabel" class="h4 fw-bold mb-2"></h3>
+          <p id="modalChallenge" class="text-muted mb-3"></p>
+          <div class="mb-4">
+            <small class="text-uppercase text-muted fw-semibold d-block mb-2" data-i18n="modal.techStack">التقنيات المستخدمة</small>
+            <div id="modalTechStack" class="d-flex flex-wrap gap-2"></div>
+          </div>
+          <div class="d-flex flex-column flex-sm-row gap-2">
+            <button type="button" id="modalSimilarBtn" class="btn btn-primary-shimmer flex-grow-1">
+              <i class="bi bi-whatsapp"></i>
+              <span data-i18n="modal.similarBtn">أريد مشروعاً مشابهاً</span>
+            </button>
+            <a id="modalDemoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+              <i class="bi bi-box-arrow-up-right"></i>
+              <span data-i18n="modal.demoBtn">معاينة</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+  <!-- Project Scripts (Order matters: config/translations -> projects -> main) -->
+  <script src="js/translations.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

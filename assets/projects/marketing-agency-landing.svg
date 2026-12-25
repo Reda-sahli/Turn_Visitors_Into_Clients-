@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="55%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#04070F"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="28%" cy="35%" r="36%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="76%" cy="55%" r="36%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glowB)"/>
+  <rect width="1200" height="675" fill="url(#glowC)"/>
+  <ellipse cx="600" cy="585" rx="460" ry="26" fill="#000" opacity="0.5"/>
+
+  <!-- Laptop -->
+  <g filter="url(#shadow)">
+    <rect x="200" y="105" width="670" height="425" rx="18" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+    <rect x="216" y="121" width="638" height="393" rx="10" fill="#0A101D"/>
+    <path d="M140 530 H930 L910 554 Q902 562 885 562 H185 Q168 562 160 554 Z" fill="#273449" stroke="#475569" stroke-width="1.5"/>
+    <rect x="475" y="530" width="120" height="8" rx="4" fill="#0F172A"/>
+
+    <!-- Header -->
+    <text x="248" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">SCALE<tspan fill="#22D3EE">LAB</tspan></text>
+    <text x="530" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94A3B8">Case Studies   Results   Growth   FAQ</text>
+    <rect x="752" y="139" width="79" height="24" rx="12" fill="url(#blueGrad)"/>
+    <text x="791.5" y="155" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#04101A">Book Call</text>
+
+    <!-- Copy -->
+    <rect x="248" y="182" width="150" height="22" rx="11" fill="#06B6D4" fill-opacity="0.18" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <text x="323" y="197" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#67E8F9">⚡ +3.5x LEADS FUNNEL</text>
+
+    <text x="248" y="246" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">TURN ADS</text>
+    <text x="248" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="url(#blueGrad)">INTO REVENUE</text>
+    <text x="248" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">High-converting Meta &amp; Google Ads</text>
+    <text x="248" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">landing pages built for ROI.</text>
+
+    <rect x="248" y="354" width="152" height="36" rx="18" fill="url(#blueGrad)"/>
+    <text x="324" y="377" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#04101A">Get Free Audit →</text>
+
+    <!-- Chart Card -->
+    <rect x="520" y="192" width="308" height="202" rx="14" fill="#0F172A" stroke="#1E3A8A"/>
+    <text x="542" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94A3B8">Conversion Rate Growth</text>
+    <text x="542" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#22D3EE">6.4%</text>
+    <text x="615" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#34D399">▲ +255%</text>
+    <path d="M542 365 L588 345 L634 330 L680 296 L726 280 L772 246 L806 232 L806 372 L542 372 Z" fill="url(#areaGrad)"/>
+    <polyline points="542,365 588,345 634,330 680,296 726,280 772,246 806,232" fill="none" stroke="url(#blueGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="806" cy="232" r="5" fill="#22D3EE"/>
+
+    <!-- KPI Row -->
+    <rect x="248" y="422" width="176" height="72" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="266" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#22D3EE">3.5x</text>
+    <text x="266" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Qualified Leads</text>
+
+    <rect x="440" y="422" width="176" height="72" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="458" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#34D399">99/100</text>
+    <text x="458" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Mobile Speed</text>
+
+    <rect x="632" y="422" width="196" height="72" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="650" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#60A5FA">ROAS</text>
+    <text x="650" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Meta &amp; Google Funnel</text>
+  </g>
+
+  <!-- Phone -->
+  <g filter="url(#shadow)">
+    <rect x="815" y="218" width="182" height="348" rx="28" fill="#1E293B" stroke="#475569" stroke-width="2.5"/>
+    <rect x="826" y="229" width="160" height="326" rx="20" fill="#0A101D"/>
+    <rect x="878" y="238" width="56" height="8" rx="4" fill="#04070F"/>
+    <text x="844" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFF">SCALE<tspan fill="#22D3EE">LAB</tspan></text>
+    <text x="844" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFF">+3.5x</text>
+    <text x="844" y="328" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#22D3EE">Client Leads</text>
+    <rect x="844" y="346" width="124" height="96" rx="10" fill="#0F172A" stroke="#1E3A8A"/>
+    <rect x="860" y="400" width="14" height="28" rx="3" fill="#1D4ED8"/>
+    <rect x="884" y="386" width="14" height="42" rx="3" fill="#2563EB"/>
+    <rect x="908" y="370" width="14" height="58" rx="3" fill="#06B6D4"/>
+    <rect x="932" y="356" width="14" height="72" rx="3" fill="#22D3EE"/>
+    <rect x="844" y="466" width="124" height="34" rx="17" fill="url(#blueGrad)"/>
+    <text x="906" y="487" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#04101A">Book Strategy Call</text>
+    <text x="906" y="524" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94A3B8">Meta Ads • CRO Funnel</text>
+  </g>
+</svg>

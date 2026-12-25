@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#1E2914"/>
+      <stop offset="55%" stop-color="#0D120F"/>
+      <stop offset="100%" stop-color="#050807"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="30%" cy="30%" r="36%">
+      <stop offset="0%" stop-color="#EAB308" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#EAB308" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="76%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="55%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glowGold)"/>
+  <rect width="1200" height="675" fill="url(#glowGreen)"/>
+  <ellipse cx="600" cy="585" rx="460" ry="26" fill="#000" opacity="0.5"/>
+
+  <!-- Laptop -->
+  <g filter="url(#shadow)">
+    <rect x="200" y="105" width="670" height="425" rx="18" fill="#1F2421" stroke="#3D4B3F" stroke-width="2"/>
+    <rect x="216" y="121" width="638" height="393" rx="10" fill="#0B110E"/>
+    <path d="M140 530 H930 L910 554 Q902 562 885 562 H185 Q168 562 160 554 Z" fill="#2A312C" stroke="#4B5A4D" stroke-width="1.5"/>
+    <rect x="475" y="530" width="120" height="8" rx="4" fill="#111613"/>
+
+    <!-- Header -->
+    <text x="248" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" letter-spacing="1">SMART<tspan fill="#FACC15">ALIM</tspan></text>
+    <text x="530" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9CA3AF">Platform   AgriTech   Awards   SIAM</text>
+    <rect x="752" y="139" width="79" height="24" rx="12" fill="url(#gold)"/>
+    <text x="791.5" y="155" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#090D0A">SIAM 2025</text>
+
+    <!-- Award pill -->
+    <rect x="248" y="182" width="184" height="24" rx="12" fill="#EAB308" fill-opacity="0.18" stroke="#FACC15" stroke-opacity="0.7"/>
+    <text x="340" y="198" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FDE047">★ PRIX DU DESIGN • UMI 2025</text>
+
+    <text x="248" y="246" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" fill="#FFFFFF">DIGITAL</text>
+    <text x="248" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" fill="url(#gold)">AGRITECH</text>
+    <text x="248" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#A1A1AA">Showcasing Smartalim at UMI Stand</text>
+    <text x="248" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#A1A1AA">and winning UMI Out Of The Box.</text>
+
+    <rect x="248" y="356" width="144" height="36" rx="18" fill="url(#gold)"/>
+    <text x="320" y="379" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#090D0A">View Showcase</text>
+
+    <!-- Abstract Award / Leaf Graphic -->
+    <g transform="translate(685, 290)">
+      <circle r="98" fill="#10B981" opacity="0.12"/>
+      <circle r="76" fill="#132219" stroke="url(#gold)" stroke-width="2.5"/>
+      <path d="M-28,22 C-28,-22 8,-44 38,-40 C38,-2 14,34 -28,22 Z" fill="#10B981" opacity="0.9"/>
+      <path d="M-28,22 Q8,0 26,-26" fill="none" stroke="#FDE047" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="38" cy="-42" r="14" fill="#FACC15"/>
+      <text x="38" y="-37" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B110E">★</text>
+    </g>
+
+    <!-- Stats Row -->
+    <rect x="248" y="422" width="176" height="72" rx="10" fill="#141C16" stroke="#2D3D31"/>
+    <text x="266" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#FDE047">1st</text>
+    <text x="266" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#9CA3AF">Prix du Design UMI</text>
+
+    <rect x="440" y="422" width="176" height="72" rx="10" fill="#141C16" stroke="#2D3D31"/>
+    <text x="458" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#34D399">SIAM</text>
+    <text x="458" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#9CA3AF">2025 Stand Rep</text>
+
+    <rect x="632" y="422" width="196" height="72" rx="10" fill="#141C16" stroke="#2D3D31"/>
+    <text x="650" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFF">Agri</text>
+    <text x="650" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#9CA3AF">Digital Food Platform</text>
+  </g>
+
+  <!-- Phone -->
+  <g filter="url(#shadow)">
+    <rect x="815" y="218" width="182" height="348" rx="28" fill="#1F2421" stroke="#4B5A4D" stroke-width="2.5"/>
+    <rect x="826" y="229" width="160" height="326" rx="20" fill="#0B110E"/>
+    <rect x="878" y="238" width="56" height="8" rx="4" fill="#050807"/>
+    <text x="844" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFF">SMART<tspan fill="#FACC15">ALIM</tspan></text>
+    <rect x="844" y="294" width="124" height="88" rx="12" fill="#132219" stroke="#2D3D31"/>
+    <path d="M880,356 C880,326 908,312 930,316 C930,342 910,364 880,356 Z" fill="#10B981"/>
+    <path d="M880,356 Q904,340 920,324" fill="none" stroke="#FDE047" stroke-width="2.5"/>
+    <text x="844" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFF">Design Award</text>
+    <text x="844" y="430" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#FDE047">UMI Out Of The Box</text>
+    <text x="844" y="448" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#9CA3AF">Meknès • SIAM 2025</text>
+    <rect x="844" y="472" width="124" height="34" rx="17" fill="url(#gold)"/>
+    <text x="906" y="493" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#090D0A">Discover Project</text>
+  </g>
+</svg>

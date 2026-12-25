@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#0D111C"/>
+      <stop offset="100%" stop-color="#06080F"/>
+    </radialGradient>
+    <radialGradient id="glow1" cx="28%" cy="35%" r="35%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="75%" cy="60%" r="35%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141129"/>
+      <stop offset="100%" stop-color="#0B0F1A"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow1)"/>
+  <rect width="1200" height="675" fill="url(#glow2)"/>
+
+  <!-- Subtle floor line -->
+  <ellipse cx="600" cy="585" rx="460" ry="26" fill="#000" opacity="0.5"/>
+
+  <!-- Laptop -->
+  <g filter="url(#shadow)">
+    <rect x="200" y="105" width="670" height="425" rx="18" fill="#1F2433" stroke="#3B4259" stroke-width="2"/>
+    <rect x="216" y="121" width="638" height="393" rx="10" fill="url(#screen)"/>
+    <!-- Base -->
+    <path d="M140 530 H930 L910 554 Q902 562 885 562 H185 Q168 562 160 554 Z" fill="#2A3042" stroke="#47506E" stroke-width="1.5"/>
+    <rect x="475" y="530" width="120" height="8" rx="4" fill="#111520"/>
+
+    <!-- Navbar inside laptop -->
+    <text x="248" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" letter-spacing="1.5">FHEM<tspan fill="#EC4899">TECH</tspan></text>
+    <text x="530" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94A3B8">Robotics   AI Lab   3D Studio   Events</text>
+    <rect x="765" y="139" width="66" height="24" rx="12" fill="url(#accent)"/>
+    <text x="798" y="155" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFF">Join Club</text>
+
+    <!-- Hero inside laptop -->
+    <rect x="248" y="182" width="136" height="22" rx="11" fill="#8B5CF6" fill-opacity="0.22" stroke="#A78BFA" stroke-opacity="0.6"/>
+    <text x="316" y="197" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#C4B5FD">CLUB IVR • 3D &amp; BRANDING</text>
+
+    <text x="248" y="246" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#FFFFFF">BUILD THE</text>
+    <text x="248" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#accent)">3D FUTURE</text>
+    <text x="248" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">Official identity, logo design, robotics</text>
+    <text x="248" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">workshops &amp; animated 3D visuals.</text>
+
+    <rect x="248" y="358" width="140" height="36" rx="18" fill="url(#accent)"/>
+    <text x="318" y="381" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Explore 3D Reel</text>
+
+    <!-- 3D Isometric Cube Artwork -->
+    <g transform="translate(690, 290)">
+      <circle r="102" fill="#8B5CF6" opacity="0.16"/>
+      <circle r="78" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.7"/>
+      <polygon points="0,-68 62,-32 0,4 -62,-32" fill="#A78BFA" opacity="0.9"/>
+      <polygon points="-62,-32 0,4 0,72 -62,36" fill="#4C1D95" opacity="0.95"/>
+      <polygon points="62,-32 0,4 0,72 62,36" fill="#EC4899" opacity="0.88"/>
+      <polygon points="0,-42 36,-21 0,0 -36,-21" fill="#38BDF8" opacity="0.65"/>
+    </g>
+
+    <!-- Bottom Cards -->
+    <rect x="248" y="422" width="176" height="72" rx="10" fill="#1C1936" stroke="#312E81"/>
+    <text x="266" y="448" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#C4B5FD">Logo &amp; Charte</text>
+    <text x="266" y="468" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94A3B8">FHEMTECH Visual System</text>
+    <rect x="266" y="478" width="90" height="4" rx="2" fill="url(#accent)"/>
+
+    <rect x="440" y="422" width="176" height="72" rx="10" fill="#1C1936" stroke="#312E81"/>
+    <text x="458" y="448" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#F472B6">Animation 3D</text>
+    <text x="458" y="468" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94A3B8">Blender Motion Promo</text>
+    <rect x="458" y="478" width="90" height="4" rx="2" fill="#EC4899"/>
+
+    <rect x="632" y="422" width="196" height="72" rx="10" fill="#1C1936" stroke="#312E81"/>
+    <text x="650" y="448" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Tech Workshops</text>
+    <text x="650" y="468" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94A3B8">Robotics • AI • Web Dev</text>
+    <rect x="650" y="478" width="90" height="4" rx="2" fill="#38BDF8"/>
+  </g>
+
+  <!-- Phone -->
+  <g filter="url(#shadow)">
+    <rect x="815" y="218" width="182" height="348" rx="28" fill="#1F2433" stroke="#47506E" stroke-width="2.5"/>
+    <rect x="826" y="229" width="160" height="326" rx="20" fill="url(#screen)"/>
+    <rect x="878" y="238" width="56" height="8" rx="4" fill="#06080F"/>
+    <text x="844" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFF">FHEM<tspan fill="#EC4899">TECH</tspan></text>
+    <text x="844" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFF">CLUB IVR</text>
+    <text x="844" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="url(#accent)">3D &amp; Robotics</text>
+    <g transform="translate(906, 404)">
+      <polygon points="0,-42 38,-20 0,2 -38,-20" fill="#A78BFA"/>
+      <polygon points="-38,-20 0,2 0,44 -38,22" fill="#4C1D95"/>
+      <polygon points="38,-20 0,2 0,44 38,22" fill="#EC4899"/>
+    </g>
+    <rect x="844" y="470" width="124" height="32" rx="16" fill="url(#accent)"/>
+    <text x="906" y="490" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFF">Watch 3D Video</text>
+    <rect x="844" y="514" width="124" height="26" rx="8" fill="#1C1936"/>
+    <text x="906" y="531" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94A3B8">Branding • Events</text>
+  </g>
+</svg>

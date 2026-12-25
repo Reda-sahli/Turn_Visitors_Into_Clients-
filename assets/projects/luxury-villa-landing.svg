@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="55%" stop-color="#0B1614"/>
+      <stop offset="100%" stop-color="#050A09"/>
+    </radialGradient>
+    <radialGradient id="glowG" cx="72%" cy="30%" r="36%">
+      <stop offset="0%" stop-color="#E6C068" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#E6C068" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6C068"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F2E28"/>
+      <stop offset="100%" stop-color="#071412"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glowG)"/>
+  <ellipse cx="600" cy="585" rx="460" ry="26" fill="#000" opacity="0.5"/>
+
+  <!-- Laptop -->
+  <g filter="url(#shadow)">
+    <rect x="200" y="105" width="670" height="425" rx="18" fill="#1B2623" stroke="#3F524A" stroke-width="2"/>
+    <rect x="216" y="121" width="638" height="393" rx="10" fill="url(#sky)"/>
+    <path d="M140 530 H930 L910 554 Q902 562 885 562 H185 Q168 562 160 554 Z" fill="#23322E" stroke="#476058" stroke-width="1.5"/>
+    <rect x="475" y="530" width="120" height="8" rx="4" fill="#0E1715"/>
+
+    <!-- Header -->
+    <text x="248" y="156" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#FDE68A" letter-spacing="2">ATLAS<tspan fill="#FFF">VILLAS</tspan></text>
+    <text x="530" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9CA3AF">Gallery   Floor Plans   Location</text>
+    <rect x="742" y="139" width="90" height="24" rx="12" fill="url(#gold)"/>
+    <text x="787" y="155" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0A1412">Private Visit</text>
+
+    <!-- Villa Architectural Vector -->
+    <g transform="translate(500, 195)">
+      <rect x="0" y="0" width="328" height="202" rx="12" fill="#0B1B18" stroke="#2D4A42"/>
+      <!-- Warm moon -->
+      <circle cx="272" cy="48" r="22" fill="#E6C068" opacity="0.22"/>
+      <circle cx="272" cy="48" r="12" fill="#FDE68A" opacity="0.8"/>
+      <!-- Modern Villa -->
+      <rect x="36" y="76" width="212" height="14" fill="#D1D5DB"/>
+      <rect x="48" y="90" width="188" height="58" fill="#172A26"/>
+      <rect x="64" y="98" width="66" height="42" fill="#E6C068" opacity="0.72"/>
+      <rect x="148" y="98" width="74" height="42" fill="#E6C068" opacity="0.55"/>
+      <rect x="20" y="146" width="286" height="8" fill="#9CA3AF" opacity="0.6"/>
+      <!-- Pool reflection -->
+      <rect x="36" y="158" width="256" height="28" rx="4" fill="#0E7490" opacity="0.7"/>
+      <rect x="64" y="162" width="66" height="10" fill="#E6C068" opacity="0.28"/>
+      <rect x="148" y="162" width="74" height="10" fill="#E6C068" opacity="0.22"/>
+    </g>
+
+    <!-- Copy -->
+    <text x="248" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#E6C068" letter-spacing="2">LUXURY REAL ESTATE</text>
+    <text x="248" y="254" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#FFFFFF">Modern</text>
+    <text x="248" y="294" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#FDE68A">Villas</text>
+    <text x="248" y="326" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#A1A1AA">Panoramic residences crafted</text>
+    <text x="248" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#A1A1AA">for private living &amp; investors.</text>
+    <rect x="248" y="362" width="150" height="36" rx="18" fill="url(#gold)"/>
+    <text x="323" y="385" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0A1412">Book Private Tour</text>
+
+    <!-- Bottom Specs -->
+    <rect x="248" y="422" width="176" height="72" rx="10" fill="#0D1E1A" stroke="#2D4A42"/>
+    <text x="266" y="452" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#FDE68A">480 m²</text>
+    <text x="266" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#9CA3AF">Living Area + Pool</text>
+
+    <rect x="440" y="422" width="176" height="72" rx="10" fill="#0D1E1A" stroke="#2D4A42"/>
+    <text x="458" y="452" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#FFFFFF">5 Beds</text>
+    <text x="458" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#9CA3AF">Suite Bathrooms</text>
+
+    <rect x="632" y="422" width="196" height="72" rx="10" fill="#0D1E1A" stroke="#2D4A42"/>
+    <text x="650" y="452" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#34D399">AR / FR</text>
+    <text x="650" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#9CA3AF">Bilingual Showcase</text>
+  </g>
+
+  <!-- Phone -->
+  <g filter="url(#shadow)">
+    <rect x="815" y="218" width="182" height="348" rx="28" fill="#1B2623" stroke="#476058" stroke-width="2.5"/>
+    <rect x="826" y="229" width="160" height="326" rx="20" fill="#081412"/>
+    <rect x="878" y="238" width="56" height="8" rx="4" fill="#050A09"/>
+    <text x="844" y="274" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#FDE68A">ATLAS<tspan fill="#FFF">VILLAS</tspan></text>
+    <rect x="844" y="294" width="124" height="92" rx="10" fill="#0E2420" stroke="#2D4A42"/>
+    <rect x="856" y="328" width="100" height="8" fill="#D1D5DB"/>
+    <rect x="862" y="336" width="88" height="28" fill="#172A26"/>
+    <rect x="870" y="340" width="32" height="20" fill="#E6C068" opacity="0.7"/>
+    <rect x="910" y="340" width="32" height="20" fill="#E6C068" opacity="0.5"/>
+    <rect x="856" y="366" width="100" height="12" fill="#0E7490" opacity="0.75"/>
+    <text x="844" y="414" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#FFF">Signature Villa</text>
+    <text x="844" y="434" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#E6C068">480 m² • Infinity Pool</text>
+    <text x="844" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#9CA3AF">Floor Plans Included</text>
+    <rect x="844" y="472" width="124" height="34" rx="17" fill="url(#gold)"/>
+    <text x="906" y="493" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0A1412">Request Viewing</text>
+  </g>
+</svg>
