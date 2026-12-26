@@ -96,17 +96,17 @@ const TRANSLATIONS = {
         cta: "أطلق صفحة الهبوط الآن"
       },
       wp: {
-        badge: "متاح عند الطلب • نُفضّل Custom / Landing",
+        badge: "خيار جيد وموثوق • إدارة سهلة",
         name: "موقع تعريفي (Site Vitrine / WordPress)",
-        desc: "خيار جيد ومتاح إذا كنت تفضّل WordPress لإدارة المحتوى بسهولة — مع أننا ننصح بـ Landing Page أو الكود المخصص لأفضل سرعة ونتائج.",
+        desc: "خيار جيد ومتاح لمن يفضّل WordPress لإدارة المحتوى بسهولة ومرونة — متاح بكل احترافية مع سرعة جيدة وتصميم متجاوب.",
         f1: "موقع تعريفي احترافي حتى 6 صفحات (WordPress / CMS)",
         f2: "تصميم متجاوب مع الهاتف والكمبيوتر",
         f3: "لوحة تحكم قياسية لتعديل النصوص والصور",
         f4: "نماذج اتصال وربط واتساب + SEO أساسي",
-        l1: "متاح لمن يطلبه: يعمل بإضافات (Plugins) وتحديثات دورية",
-        l2: "للأنظمة المخصصة، الكود المخصص خيار أقوى",
-        l3: "للحملات السريعة، صفحة الهبوط (Landing Page) أسرع",
-        cta: "اطلب WordPress عبر واتساب"
+        l1: "إدارة سهلة للمقالات والصفحات بدون خبرة برمجية",
+        l2: "إضافات جاهزة (Plugins) ومرونة في إضافة الميزات",
+        l3: "خيار عملي وممتاز للمواقع التعريفية والمدونات",
+        cta: "اطلب موقع WordPress عبر واتساب"
       },
       custom: {
         badge: "👑 الأكثر طلباً • أقصى سرعة وقوة",
@@ -122,8 +122,8 @@ const TRANSLATIONS = {
       }
     },
     comparison: {
-      title: "لماذا تختار البراندات الذكية الكود المخصص وصفحات الهبوط النقية؟",
-      subtitle: "مقارنة سريعة توضح الفرق الحقيقي في الأداء والنتائج",
+      title: "مقارنة واضحة تساعدك تختار الحل الأنسب لمشروعك",
+      subtitle: "كل خيار له نقاط قوته — صفحة الهبوط للسرعة، WordPress لإدارة المحتوى، والكود المخصص لأقصى أداء",
       feature: "الميزة",
       landing: "Landing Page",
       wp: "WordPress",
@@ -131,16 +131,19 @@ const TRANSLATIONS = {
       r1: "سرعة التحميل",
       r2: "تصميم فريد للبراند",
       r3: "الحماية والأمان",
-      r4: "بدون ثقل الإضافات (Zero Bloat)",
+      r4: "الإضافات وسهولة الإدارة",
       r5: "قابلية التوسع ونظام تسيير",
-      r6: "ملكية كاملة للكود",
+      r6: "ملكية كاملة للمشروع",
       fast: "فائقة",
-      medium: "متوسطة",
-      limited: "محدود بقالب",
-      needsUpdates: "يتطلب تحديثات",
-      singlePage: "صفحة واحدة",
+      good: "جيدة",
+      medium: "جيدة",
+      cleanCode: "كود نقي وخفيف",
+      easyPlugins: "إضافات جاهزة",
+      limited: "قوالب قابلة للتخصيص",
+      needsUpdates: "جيد مع تحديثات دورية",
+      singlePage: "مركّزة للتحويل",
       unlimited: "غير محدودة",
-      partial: "جزئية"
+      partial: "كاملة للمحتوى والملفات"
     },
     guarantee: {
       title: "عملية بدون مخاطرة: عاين ووافق على التصميم قبل الإطلاق النهائي",
@@ -225,8 +228,8 @@ const TRANSLATIONS = {
     faq: {
       eyebrow: "الأسئلة الشائعة",
       title: 'إجابات واضحة <span class="text-gradient">قبل البدء</span>',
-      q1: "الكود المخصص أم WordPress — أيهما أفضل لمشروعي؟",
-      a1: "WordPress خيار جيد ومتاح لمن يريده لتعديل المحتوى بسهولة، لكننا نُفضّل وننصح دائماً بصفحة الهبوط (Landing Page) للانطلاق السريع أو الكود المخصص (Custom Code) للسرعة القصوى، الأمان، والتصميم الفريد بدون ثقل الإضافات.",
+      q1: "الكود المخصص أم WordPress أم صفحة هبوط — أيهما أفضل لمشروعي؟",
+      a1: "كل خيار ممتاز حسب هدفك: WordPress خيار جيد جداً لإدارة المحتوى والمدونات بسهولة، صفحة الهبوط (Landing Page) مثالية للانطلاق السريع والحملات الإعلانية، والكود المخصص (Custom Code) هو الأقوى للسرعة القصوى والأنظمة المخصصة.",
       q2: "كم يستغرق تصميم صفحة هبوط أو متجر إلكتروني؟",
       a2: "صفحة الهبوط الاحترافية تكون جاهزة عادة خلال 2 إلى 4 أيام عمل. أما المتاجر الإلكترونية ومواقع الشركات فتستغرق بين 7 إلى 14 يوماً، وأنظمة التسيير المخصصة حسب حجم الميزات المطلوبة مع جدول زمني واضح قبل البدء.",
       q3: "هل سيعمل الموقع بسلاسة لزوار إنستغرام عبر الهاتف؟",
@@ -306,16 +309,16 @@ const TRANSLATIONS = {
         cta: "Lancer ma Landing Page"
       },
       wp: {
-        badge: "DISPO SUR DEMANDE • CUSTOM RECOMMANDÉ",
+        badge: "BONNE OPTION • GESTION FACILE",
         name: "Site Vitrine / WordPress",
-        desc: "Une bonne option disponible si vous souhaitez WordPress — même si je recommande plutôt une Landing Page ou du Custom Code pour une vitesse et une liberté optimales.",
+        desc: "Une très bonne option si vous préférez WordPress pour gérer votre contenu facilement — livré avec un design soigné, responsive et une bonne vitesse.",
         f1: "Site vitrine jusqu'à 6 pages (WordPress / CMS)",
         f2: "Design responsive mobile & desktop",
         f3: "Tableau de bord d'administration standard",
         f4: "Formulaires, WhatsApp & SEO de base",
-        l1: "Disponible sur demande : repose sur des plugins & mises à jour",
-        l2: "Pour des fonctions sur mesure, le Custom Code est idéal",
-        l3: "Pour convertir vite en Ads, la Landing Page est plus rapide",
+        l1: "Gestion simple des pages et articles sans coder",
+        l2: "Plugins prêts à l'emploi pour faire évoluer le site",
+        l3: "Idéal pour les sites vitrines, blogs et PME",
         cta: "Demander WordPress sur WhatsApp"
       },
       custom: {
@@ -332,8 +335,8 @@ const TRANSLATIONS = {
       }
     },
     comparison: {
-      title: "Pourquoi les marques performantes choisissent le Custom Code & les Landing Pages ?",
-      subtitle: "Comparaison directe sur la vitesse, la sécurité et la rentabilité",
+      title: "Un comparatif clair pour choisir la meilleure solution",
+      subtitle: "Chaque option a ses forces — Landing Page pour la rapidité, WordPress pour la gestion, Custom Code pour la performance",
       feature: "Critère",
       landing: "Landing Page",
       wp: "WordPress",
@@ -341,16 +344,19 @@ const TRANSLATIONS = {
       r1: "Vitesse de chargement",
       r2: "Design unique de marque",
       r3: "Sécurité & fiabilité",
-      r4: "Zéro surcharge de plugins",
+      r4: "Plugins & simplicité",
       r5: "Évolutivité & gestion",
-      r6: "Propriété totale du code",
+      r6: "Propriété du projet",
       fast: "Ultra-rapide",
-      medium: "Moyenne",
-      limited: "Limitée au thème",
-      needsUpdates: "Mises à jour requises",
-      singlePage: "Page unique",
+      good: "Bonne",
+      medium: "Bonne",
+      cleanCode: "Code pur et léger",
+      easyPlugins: "Plugins prêts",
+      limited: "Thèmes personnalisables",
+      needsUpdates: "Bon avec mises à jour",
+      singlePage: "Ciblée conversion",
       unlimited: "Illimitée",
-      partial: "Partielle"
+      partial: "Contenu & fichiers complets"
     },
     guarantee: {
       title: "Processus zéro risque : visualisez et validez votre design avant le lancement final",
@@ -435,8 +441,8 @@ const TRANSLATIONS = {
     faq: {
       eyebrow: "Questions fréquentes",
       title: 'Des réponses claires <span class="text-gradient">avant de démarrer</span>',
-      q1: "Custom Code ou WordPress — que choisir pour mon business ?",
-      a1: "WordPress reste une bonne option si vous y tenez, mais je recommande plutôt une Landing Page pour lancer vite ou du Custom Code pour une vitesse maximale, une sécurité renforcée et zéro surcharge de plugins.",
+      q1: "Custom Code, WordPress ou Landing Page — que choisir ?",
+      a1: "Les trois sont de très bonnes options selon votre objectif : WordPress est idéal pour gérer votre contenu facilement, la Landing Page est parfaite pour lancer vite et convertir vos pubs, et le Custom Code offre la vitesse et la liberté maximales.",
       q2: "En combien de temps livrez-vous une Landing Page ou un site ?",
       a2: "Une Landing Page est livrée en 2 à 4 jours ouvrés. Une boutique e-commerce ou un site vitrine prend 7 à 14 jours, et un système de gestion sur mesure selon le cahier des charges.",
       q3: "Mon site sera-t-il fluide pour les visiteurs venant d'Instagram sur mobile ?",
@@ -516,16 +522,16 @@ const TRANSLATIONS = {
         cta: "Launch My Landing Page"
       },
       wp: {
-        badge: "AVAILABLE ON REQUEST • CUSTOM PREFERRED",
+        badge: "SOLID OPTION • EASY MANAGEMENT",
         name: "Site Vitrine / WordPress Website",
-        desc: "A good option if you specifically want WordPress for easy CMS editing — though I personally recommend a Landing Page or Custom Code for top speed and results.",
+        desc: "A great option if you want WordPress for easy content management — delivered with clean responsive design, good speed, and full setup.",
         f1: "Up to 6-page business website (WordPress / CMS)",
         f2: "Responsive mobile & desktop layout",
         f3: "Standard admin dashboard",
         f4: "Contact forms, WhatsApp & basic SEO",
-        l1: "Available on request: relies on plugins & periodic updates",
-        l2: "For custom features, Custom Code is the stronger choice",
-        l3: "For fast ad launches, a Landing Page converts faster",
+        l1: "Easy page and blog editing without coding",
+        l2: "Rich plugin ecosystem to add features easily",
+        l3: "Great practical choice for showcase sites & blogs",
         cta: "Ask About WordPress on WhatsApp"
       },
       custom: {
@@ -542,8 +548,8 @@ const TRANSLATIONS = {
       }
     },
     comparison: {
-      title: "Why Smart Brands Choose Custom Code & Clean Landing Pages",
-      subtitle: "A quick comparison of real speed, security, and scalability",
+      title: "Clear Comparison To Pick The Best Option For You",
+      subtitle: "Each option shines — Landing Page for fast launches, WordPress for easy CMS, Custom Code for max performance",
       feature: "Feature",
       landing: "Landing Page",
       wp: "WordPress",
@@ -551,16 +557,19 @@ const TRANSLATIONS = {
       r1: "Loading Speed",
       r2: "Unique Design",
       r3: "Security",
-      r4: "Zero Plugin Bloat",
+      r4: "Plugins & Ease of Use",
       r5: "Scalability & Systems",
-      r6: "Full Ownership",
+      r6: "Full Project Ownership",
       fast: "Ultra-fast",
-      medium: "Medium",
-      limited: "Theme-limited",
-      needsUpdates: "Needs updates",
-      singlePage: "Single page",
+      good: "Good",
+      medium: "Good",
+      cleanCode: "Clean & lightweight",
+      easyPlugins: "Ready-made plugins",
+      limited: "Customizable themes",
+      needsUpdates: "Good w/ updates",
+      singlePage: "Conversion-focused",
       unlimited: "Unlimited",
-      partial: "Partial"
+      partial: "Full content & files"
     },
     guarantee: {
       title: "Zero-Risk Process: Preview & approve your design before final launch",
@@ -645,8 +654,8 @@ const TRANSLATIONS = {
     faq: {
       eyebrow: "Frequently Asked Questions",
       title: 'Clear Answers <span class="text-gradient">Before We Start</span>',
-      q1: "Custom Code vs. WordPress — which is better for my business?",
-      a1: "WordPress is a solid option if you specifically want it for easy editing, though I prefer and recommend a Landing Page for fast ad launches or Custom Code for maximum speed, security, and zero plugin bloat.",
+      q1: "Custom Code, WordPress, or Landing Page — which is best?",
+      a1: "All three are great depending on your goal: WordPress is ideal for easy content editing and showcase sites, a Landing Page is best for fast ad launches, and Custom Code delivers top speed, security, and custom features.",
       q2: "How fast can you build my Landing Page or Website?",
       a2: "A Landing Page typically takes 2–4 business days. E-Commerce stores and business sites take 7–14 days, and custom management systems follow a clear milestone timeline.",
       q3: "Will my website work smoothly for customers clicking from Instagram on their phones?",
